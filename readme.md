@@ -24,6 +24,12 @@ adding more and more as I learn. As of now, Available topics are
             to a given destination IP and MAC. It then also checks for ICMP reply and ignores any other frames infinitely.
         </td>
     </tr>
+    <tr>
+        <td>TCP</td>
+        <td>Implementation of a linux userspace program in C that constructs TCP packets, establishes server and client and 
+        communicates. It has 3 programs, a basic server client program, a sequential chat app and a port scanner. Manual construction
+        of packets at this point was too deep and hence I let the kernel APIs handle it.</td>
+    </tr>
 </table>
 
 ### Author
